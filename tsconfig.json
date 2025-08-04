@@ -22,16 +22,12 @@
         "name": "next"
       }
     ],
-     "baseUrl": ".",
     "paths": {
       "@*": [
         "./src/*"
       ],
       "@pages/*": [
         "./pages/*"
-      ],
-      "@lib/*": [
-        "src/lib/*"
       ]
     },
     "incremental": true
