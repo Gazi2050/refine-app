@@ -1,47 +1,79 @@
-# refine-app
+# Shadcn Admin Dashboard
 
-<div align="center" style="margin: 30px;">
-    <a href="https://refine.dev">
-    <img alt="refine logo" src="https://refine.ams3.cdn.digitaloceanspaces.com/readme/refine-readme-banner.png">
-    </a>
-</div>
-<br/>
+Admin Dashboard UI crafted with Shadcn and Vite. Built with responsiveness and accessibility in mind.
 
-This [Refine](https://github.com/refinedev/refine) project was generated with [create refine-app](https://github.com/refinedev/refine/tree/master/packages/create-refine-app).
+![alt text](public/images/shadcn-admin.png)
 
-## Getting Started
+I've been creating dashboard UIs at work and for my personal projects. I always wanted to make a reusable collection of dashboard UI for future projects; and here it is now. While I've created a few custom components, some of the code is directly adapted from ShadcnUI examples.
 
-A React Framework for building internal tools, admin panels, dashboards & B2B apps with unmatched flexibility ✨
+> This is not a starter project (template) though. I'll probably make one in the future.
 
-Refine's hooks and components simplifies the development process and eliminates the repetitive tasks by providing industry-standard solutions for crucial aspects of a project, including authentication, access control, routing, networking, state management, and i18n.
+## Features
 
-## Available Scripts
+- Light/dark mode
+- Responsive
+- Accessible
+- With built-in Sidebar component
+- Global Search Command
+- 10+ pages
+- Extra custom components
 
-### Running the development server.
+## Tech Stack
+
+**UI:** [ShadcnUI](https://ui.shadcn.com) (TailwindCSS + RadixUI)
+
+**Build Tool:** [Vite](https://vitejs.dev/)
+
+**Routing:** [TanStack Router](https://tanstack.com/router/latest)
+
+**Type Checking:** [TypeScript](https://www.typescriptlang.org/)
+
+**Linting/Formatting:** [Eslint](https://eslint.org/) & [Prettier](https://prettier.io/)
+
+**Icons:** [Tabler Icons](https://tabler.io/icons)
+
+**Auth (partial):** [Clerk](https://go.clerk.com/GttUAaK)
+
+## Run Locally
+
+Clone the project
 
 ```bash
-    pnpm dev
+  git clone https://github.com/satnaing/shadcn-admin.git
 ```
 
-### Building for production.
+Go to the project directory
 
 ```bash
-    pnpm build
+  cd shadcn-admin
 ```
 
-### Running the production server.
+Install dependencies
 
 ```bash
-    pnpm start
+  pnpm install
 ```
 
-## Learn More
+Start the server
 
-To learn more about **Refine**, please check out the [Documentation](https://refine.dev/docs)
+```bash
+  pnpm run dev
+```
 
-- **REST Data Provider** [Docs](https://refine.dev/docs/core/providers/data-provider/#overview)
-- **Tailwind CSS** [Docs](https://refine.dev/docs/guides-concepts/general-concepts/#headless-concept)
+## Sponsoring this project ❤️
+
+If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/satnaing) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/satnaing) as well. Don’t worry, every penny helps. Thank you! 🙏
+
+For questions or sponsorship inquiries, feel free to reach out at [contact@satnaing.dev](mailto:contact@satnaing.dev).
+
+### Current Sponsor
+
+- [Clerk](https://go.clerk.com/GttUAaK) - for backing the implementation of Clerk in this project
+
+## Author
+
+Crafted with 🤍 by [@satnaing](https://github.com/satnaing)
 
 ## License
 
-MIT
+Licensed under the [MIT License](https://choosealicense.com/licenses/mit/)
